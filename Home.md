@@ -1,1 +1,1 @@
-Welcome to the sldeditor wiki!
+Welcome to the SLD Editor wiki!
