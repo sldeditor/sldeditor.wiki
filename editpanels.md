@@ -2,7 +2,7 @@
 
 The SymbolizerDetailsPanel displays the panel for the selected item in the SLDTree.
 
-![details](/uploads/8264bf44a31f422ad7c5f6d1bc465a82/details.png)
+![details](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/details.png)
 
 Which panel to display is determined by the contents of the following::
 
@@ -55,7 +55,7 @@ All the panels inherit from StandPanel which contains common data, e.g. name, de
 
 The ui components displayed in these panels are read from XML configuration files in `se-app/src/main/resources/ui`
 
-![panelconfig](/uploads/cd2a503b0ffd5d71bd76044a74490f78/panelconfig.png)
+![panelconfig](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/panelconfig.png)
 
 The configuration files are:
 
