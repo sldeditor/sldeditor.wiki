@@ -1,7 +1,7 @@
 # Edit Window Framework
 For a single symbol the editor window comprises the following:
 
-![editorwindow](/uploads/c745d28d12bebcd7e7ca78d44cf43fa3/editorwindow.png)
+![editorwindow](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/editorwindow.png)
 
 | Class                         | Description                                                                                 |
 |-------------------------------|---------------------------------------------------------------------------------------------|
