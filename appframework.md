@@ -2,7 +2,7 @@
 
 The main application class is SLDEditor, the user interface is structured as follows:
 
-![application](/uploads/120bda0b4f2df033f23f387d177bf860/application.png)
+![Application Framework](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/application.png)
 
 Files are loaded into the application using the FileSystemExtension via tree structure representing the file system.
 
