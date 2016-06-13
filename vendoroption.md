@@ -3,7 +3,7 @@
 Vendor options are extensions to the SLD standard.  Vendor options are defined in the SLD Editor application as vendor option types which represent a
 software package and minimum and maximum version numbers the vendor option is valid for.
 
-![vendoroption](/uploads/30ee4cc6cbf30d07e7d4f777b7b93930/vendoroption.png)
+![vendoroption](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/vendoroption.png)
 
 The SLD Editor application contains a library of vendor options that it supports.  Within the SLD being editor the user selects the 
 software package version being targeted and this determines which vendor options are supported.
@@ -20,7 +20,7 @@ If no *vendorOption* attribute is present then it is assumed that the ui panel h
 | `start`        | Earliest software version that this vendor option is supported.,If the attribute is missing the version is assumed to be 0.0.0        | Yes      |
 | `end`          | Latest software version that this vendor option is supported.,If the attribute is missing the version is assumed to be in the future. | Yes      |
 
-![versions](/uploads/fbdbf9dcbbc74a8e2b1d8d801d0d67ea/versions.png)
+![versions](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/versions.png)
 
 As can be seen from the diagram above the GeoServerLabel vendor option was first implemented in version 2.4.1,  if the user selects the following
 version these are the vendor options that will be displayed:
