@@ -6,7 +6,7 @@ SLD symbols are passed around the application using classes that implement the S
 
 and has the following relationships:
 
-![slddata](/uploads/6d0d6e11d6c98b2737f3acce7df32c40/slddata.png)
+![slddata](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/slddata.png)
 
 The SLDData class defines the following:
 
