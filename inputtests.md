@@ -1,7 +1,7 @@
 # How to write an input test
 Input tests check to see if a SLD file is loaded into the SLD Editor application and the correct values are displayed in the fields.
 
-Add a JUnit test to a file in `se-app/src/test/java/com.sleditor.test/sldcookbook`, e.g. `SLDCookbookPoint.java`
+To add a new input test, add a JUnit test to a file in `se-app/src/test/java/com/sleditor/test/sldcookbook`, e.g. `SLDCookbookPoint.java`
 
 Add the following:
 ```java
