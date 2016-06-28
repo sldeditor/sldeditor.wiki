@@ -60,10 +60,118 @@ The `Setup` element configures which panel is displayed, as if the user has clic
         </Setup>
 ```
 
-Title|Image|Expected Panel|
------|-----|--------------|
-Named Layer|![Named Layer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/namedlayer.png)|com.sldeditor.ui.detail.NamedLayerDetails|
-Style|![Style](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/style.png)|com.sldeditor.ui.detail.StyleDetails|
-Rule|![Rule 1](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule1.png)|com.sldeditor.ui.detail.RuleDetails|
-Rule|![Rule 2](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule2.png)|com.sldeditor.ui.detail.RuleDetails|
-Symbolizer|![Symbolizer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/symbolizer.png)|com.sldeditor.ui.detail.SymbolizerDetails|
+### Named Layer
+
+![Named Layer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/namedlayer.png)
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.NamedLayerDetails">
+            <Layer index="0"/>
+        </Setup>
+```
+
+### Style
+![Style](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/style.png)
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.StyleDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+        </Setup>
+```
+
+### Feature Type Styles
+![Feature Type Style](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/featuretypestyle.png)
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.FeatureTypeStyleDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+        </Setup>
+```
+
+### Rule
+![Rule 1](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule1.png)
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.RuleDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="0"/>
+        </Setup>
+```
+
+![Rule 2](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule2.png)
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.RuleDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="1"/>
+        </Setup>
+```
+
+### Symbolizer
+![Symbolizer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/symbolizer.png)
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.SymbolizerDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="1"/>
+            <Symbolizer index="0"/>
+        </Setup>
+```
+
+### Point Symbolizer Details
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.PointFillDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="0"/>
+            <Symbolizer index="0"/>
+            <SymbolizerDetail index="0"/>
+        </Setup>
+```
+
+### Line Symbolizer Details
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.StrokeDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="0"/>
+            <Symbolizer index="0"/>
+            <SymbolizerDetail index="1"/>
+        </Setup>
+```
+### Polygon Symbolizer Details
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.PolygonFillDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="0"/>
+            <Symbolizer index="0"/>
+            <SymbolizerDetail index="0"/>
+        </Setup>
+```
+
+```xml
+        <Setup expectedPanel="com.sldeditor.ui.detail.StrokeDetails">
+            <Layer index="0"/>
+            <Style index="0"/>
+            <FeatureTypeStyle index="0"/>
+            <Rule index="0"/>
+            <Symbolizer index="0"/>
+            <SymbolizerDetail index="1"/>
+        </Setup>
+```
