@@ -63,6 +63,7 @@ The child elements specify which branch of the tree structure to select by speci
 The `expectedPanel` contains the Java class name of the panel class that is expected to be displayed if the configured panel is selected.
 
 ### Named Layer
+To select the named layer use the following configuration:
 
 ![Named Layer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/namedlayer.png)
 
@@ -73,6 +74,8 @@ The `expectedPanel` contains the Java class name of the panel class that is expe
 ```
 
 ### Style
+To select the style use the following configuration:
+
 ![Style](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/style.png)
 
 ```xml
@@ -82,7 +85,9 @@ The `expectedPanel` contains the Java class name of the panel class that is expe
         </Setup>
 ```
 
-### Feature Type Styles
+### Feature Type Style
+To select the feature type style use the following configuration:
+
 ![Feature Type Style](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/featuretypestyle.png)
 
 ```xml
@@ -108,7 +113,7 @@ Up to this point in the SLD structure there are usually only ever one named laye
         </Setup>
 ```
 
-To select the second rule use the following configuration:
+To select the second rule use the following configuration:<p>
 ![Rule 2](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule2.png)
 
 ```xml
@@ -121,6 +126,8 @@ To select the second rule use the following configuration:
 ```
 
 ### Symbolizer
+To select the symbolizer use the following configuration:
+
 ![Symbolizer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/symbolizer.png)
 
 ```xml
