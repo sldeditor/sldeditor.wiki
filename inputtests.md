@@ -47,3 +47,23 @@ The format of the `<PanelTests>` element is as follows:
     </PanelTests>
 </SldEditor_test>
 ```
+#### Panel Tests - Setup
+The `Setup` element configures which panel is displayed, as if the user has clicked on part of the SLD structure tree in the application.
+```xml
+        <Setup expectedPanel="<Panel Java class name>">
+            <FeatureTypeStyle index="2"/>
+            <Layer index="0"/>
+            <Rule index="0"/>
+            <Style index="0"/>
+            <Symbolizer index="0"/>
+            <SymbolizerDetail index="0"/>
+        </Setup>
+```
+
+Title|Image|Expected Panel|
+-----|-----|--------------|
+Named Layer|![Named Layer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/namedlayer.png)|com.sldeditor.ui.detail.NamedLayerDetails|
+Style|![Style](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/style.png)|com.sldeditor.ui.detail.StyleDetails|
+Rule|![Rule 1](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule1.png)|com.sldeditor.ui.detail.RuleDetails|
+Rule|![Rule 2](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule2.png)|com.sldeditor.ui.detail.RuleDetails|
+Symbolizer|![Symbolizer](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/symbolizer.png)|com.sldeditor.ui.detail.SymbolizerDetails|
