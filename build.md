@@ -22,7 +22,7 @@ Double click it or run it from the command line.
 It has the following command line options:<br>
 `SLDEditor.jar -extension.file.folder=<folder to start up in>`
 
-# Build on GitHub (Continuous Integration)
+# Continuous Integration
 On GitHub the build is handled by [Travis CI](https://travis-ci.org/robward-scisys/sldeditor) and is kicked off when files are pushed to the repository.
 
 The build status of the master branch is shown on the README.md file.
