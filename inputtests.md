@@ -201,3 +201,37 @@ To check the polygon symbolizer stroke details use the following configuration:
             <SymbolizerDetail index="1"/>
         </Setup>
 ```
+
+## Test Values
+The `FieldTests` element contains all the instructions to compare actual values against expected values, for example:
+
+```xml
+        <FieldTests>
+            <LiteralString value="circle" field="SYMBOL_TYPE"/>
+            <LiteralString value="#0033CC" field="FILL_COLOUR"/>
+            <LiteralDouble value="16.0" field="SIZE"/>
+            <LiteralDouble value="0.0" field="ANGLE"/>
+            <Disabled field="GAP"/>
+            <Disabled field="INITIAL_GAP"/>
+            <LiteralDouble value="1.0" field="OPACITY"/>
+        </FieldTests>
+```
+
+For XML elements the `field` attribute corresponds to the `FieldIdEnum` the values of which are [here](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/java/com/sldeditor/common/xml/ui/FieldIdEnum.java).
+### Field Values
+The following values can be tested:
+* String
+`<LiteralString value="<expected value>" field="<field id>"/>`
+* Double
+`<LiteralDouble value="<expected value>" field="<field id>"/>`
+* Integer
+`<LiteralInt value="<expected value>" field="<field id>"/>`
+* Boolean
+`<LiteralBoolean value="<expected value>" field="<field id>"/>`
+* Expressions
+`<Expression expression="<expected expression>" field="<field id>"/>`
+* Attribute
+`<Attribute attribute="<expected attribute>" field="<field id>"/>`
+
+### Field State
+All fields are assumed to be enabled, so when checking for a value with `LiteralString` or `LiteralDouble` the field is check to see if it is enabled as well as comparing the value. To test whether a field is disabled use the following:<p>`<Disabled field="<fieldid>"/>`
