@@ -7,4 +7,4 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
 - [Contributing](contributing)
 - [Release Procedure](release)
 - [Developers Guide](devguide)
-
+- [Generate SLD](generatesld)
