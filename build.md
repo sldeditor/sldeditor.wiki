@@ -6,7 +6,7 @@ To build the SLD Editor application the following tools are needed:
 
 https://github.com/robward-scisys/sldeditor.git
 
-Checkout sldeditor using git (a new directory “sldeditor” will be created):
+Checkout the application using git (a new directory `sldeditor` will be created):
 
 `git clone https://github.com/robward-scisys/sldeditor.git`<br>
 
