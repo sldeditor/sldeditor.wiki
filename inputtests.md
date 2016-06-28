@@ -48,7 +48,7 @@ The format of the `<PanelTests>` element is as follows:
 </SldEditor_test>
 ```
 #### Panel Tests - Setup
-The `Setup` element configures which panel is displayed, as if the user has clicked on part of the SLD structure tree in the application.
+The `Setup` element configures which panel is displayed, as if the user has clicked on part of the SLD structure tree in the application, e.g.
 ```xml
         <Setup expectedPanel="<Panel Java class name>">
             <FeatureTypeStyle index="2"/>
@@ -59,6 +59,8 @@ The `Setup` element configures which panel is displayed, as if the user has clic
             <SymbolizerDetail index="0"/>
         </Setup>
 ```
+The child elements specify which branch of the tree structure to select by specifying the index number of each branch.  The following sections show how to configure setting up a panel.
+The `expectedPanel` contains the Java class name of the panel class that is expected to be displayed if the configured panel is selected.
 
 ### Named Layer
 
@@ -92,6 +94,9 @@ The `Setup` element configures which panel is displayed, as if the user has clic
 ```
 
 ### Rule
+
+Up to this point in the SLD structure there are usually only ever one named layer, style, etc.  To select the first rule in a SLD use:
+
 ![Rule 1](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule1.png)
 
 ```xml
@@ -103,6 +108,7 @@ The `Setup` element configures which panel is displayed, as if the user has clic
         </Setup>
 ```
 
+To select the second rule use the following configuration:
 ![Rule 2](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/rule2.png)
 
 ```xml
@@ -128,6 +134,9 @@ The `Setup` element configures which panel is displayed, as if the user has clic
 ```
 
 ### Point Symbolizer Details
+To check the point symbolizer details use the following configuration:
+
+![Point Symbolizer Details](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/pointfill.png)
 
 ```xml
         <Setup expectedPanel="com.sldeditor.ui.detail.PointFillDetails">
@@ -141,6 +150,9 @@ The `Setup` element configures which panel is displayed, as if the user has clic
 ```
 
 ### Line Symbolizer Details
+To check the line symbolizer details use the following configuration:
+
+![LineSymbolizer Details](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/linestroke.png)
 
 ```xml
         <Setup expectedPanel="com.sldeditor.ui.detail.StrokeDetails">
@@ -154,6 +166,9 @@ The `Setup` element configures which panel is displayed, as if the user has clic
 ```
 ### Polygon Symbolizer Details
 
+To check the polygon symbolizer fill details use the following configuration:
+
+![Polygon Symbolizer Fill Details](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/polygonfill.png)
 ```xml
         <Setup expectedPanel="com.sldeditor.ui.detail.PolygonFillDetails">
             <Layer index="0"/>
@@ -164,6 +179,10 @@ The `Setup` element configures which panel is displayed, as if the user has clic
             <SymbolizerDetail index="0"/>
         </Setup>
 ```
+
+To check the polygon symbolizer stroke details use the following configuration:
+
+![Polygon Symbolizer Stroke Details](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/testing/polygonstroke.png)
 
 ```xml
         <Setup expectedPanel="com.sldeditor.ui.detail.StrokeDetails">
