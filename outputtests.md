@@ -3,7 +3,7 @@ Output tests load an SLD file into the application, change values (as if the use
 
 The output test configuration file are very similar to the [input tests](inputtests).  The difference is that after every instruction to set a value the resulting SLD file is checked to see if the value set appears in the SLD file as expected.
 
-To add a new output test, add a JUnit test to a file in `se-app/src/test/java/com.sleditor.test/output`, e.g. `CheckLineValues.java`
+To add a new output test, add a JUnit test to a file in `se-app/src/test/java/com/sleditor/test/output`, e.g. `CheckLineValues.java`
 
 Add the following:
 ```java
