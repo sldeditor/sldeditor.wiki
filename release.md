@@ -14,20 +14,21 @@ The release process involves a couple changes to the repository: updating the ve
 
     git checkout -b release-v0.2.0 master
 
-## Create a changelog
-Create a changelog for all merges to master since the previous release. You'll want to create a log for all changes since the previous release and name the resulting file like the target release.
+## Create a CHANGELOG.md
+Create a CHANGELOG.md for all merges to master since the previous release. You'll want to create a log for all changes since the previous release and name the resulting file like the target release.
 
-Edit the resulting changelog file with any summary notes or special upgrade considerations.
+The project uses (Github-Changelog-Generator)[https://github.com/skywinder/Github-Changelog-Generator] to automatically generate a CHANGELOG.md file.
 
-You can extract the upgrade considerations from the [`changelog/upgrade-notes.md`](https://github.com/robward-scisys/sldeditor/tree/master/changelog/upgrade-notes.md) file, by looking at any upgrade notes since the previous release.
+Follow the instructions to install (Github-Changelog-Generator)[https://github.com/skywinder/Github-Changelog-Generator] (and Ruby if necessary) and generate a GitHub token.
 
-If the [`changelog/upgrade-notes.md`](https://github.com/robward-scisys/sldeditor/tree/master/changelog/upgrade-notes.md)
-file does not already have a header for the current release, create a header with the version number (e.g. `### v0.2.0`).
+Run the script in `build/changelog` to generate the `CHANGELOG.md` file.
+
+Edit the resulting CHANGELOG.md file with any summary notes or special upgrade considerations.
 
 Commit your changes:
 
-    git add changelog
-    git commit -m 'Changelog for v0.2.0'
+    git add CHANGELOG.md
+    git commit -m 'CHANGELOG.md for v0.2.0'
 
 ## Update `pom.xml`
 
@@ -68,6 +69,6 @@ Tag the release.  In a working copy of the sldeditor repo:
     # push the tag
     git push --tags sldeditor
 
-### Github issues
+### GitHub issues
 
 Move all open issues that are in the current milestone to the next one if needed. Close out the milestone and create a milestone for the next release.
