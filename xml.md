@@ -3,35 +3,52 @@ JAXB has been used to generate Java classes from an xsd schema to read and write
 
 On reading the XML file it is validated against it's schema and any messages displayed in the console window.
 
-The xsd files are in the folder `src/main/resources/xsd'.
+The xsd files are in the folder `src/main/resources/xsd`.
 
 ## Attribute Panel Configuration
 The panels displayed in the application to allow the configuration of values are made up of the following configuration definitions.
 
 ### FieldId
-The `FieldIdEnum` uniquely identifies a field and is a simple XML `enumeration` and is defined here:
+The `FieldIdEnum` uniquely identifies a field and is a simple XML `enumeration` and the schema is defined here:
 [fieldid.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/fieldid.xsd)
 ### GroupId
-The `GroupIdEnum` uniquely identifies a group of fields and is a simple XML `enumeration`.  Groups display fields together in a group box and optionally allow the whole group, including fields, to be enabled/disabled and is defined here:
+The `GroupIdEnum` uniquely identifies a group of fields and is a simple XML `enumeration`.  Groups display fields together in a group box and optionally allow the whole group, including fields, to be enabled/disabled and the schema is defined here:
 [groupid.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/groupid.xsd)
 ### Panel Details
-[paneldetails.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/paneldetails.xsd)
+Panel details contain all the fields for a particular part of an SLD symbol, e.g. point fill, stroke, feature type style, etc. and the schema is here: [paneldetails.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/paneldetails.xsd)
+
+The full xsd looks like this:
+![Panel Details](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/xsd/paneldetails.png)
+Click [here](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/xsd/paneldetails.png) for original image.
 
 ## Symbol Type
-- [symboltype.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/symboltype.xsd)
+Depending on the panel selected from the SLD tree determines which symbols can be selected.  For example a polygon can have a solid fill but a line or polygon stroke can not.  Also depending on which symbol is selected fields can be enabled or disabled.
+
+The schema is defined here : [symboltype.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/symboltype.xsd)
 
 ## Tree items
-- [SLDTreeItem.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/SLDTreeItem.xsd)
-
-Specifies an enumeration uniquely identifying different parts of an SLD symbol.
+The SLDTreeItem specifies an enumeration uniquely identifying different parts of an SLD symbol, schema is defined here:[SLDTreeItem.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/SLDTreeItem.xsd)
 
 ## Environment Variables
-- [envvar.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/envvar.xsd)
+The environment variables configuration is here: [envvar.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/envvar.xsd)
+
+The environment variable configuration needs to specify:
+- Allowed data types
+- Built-in environment variables, e.g. WMS
+
+![Environment variable schema](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/xsd/envvar.png)
 
 ## Testing
-- [testvalue.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/testvalue.xsd)
+The schema to define integration tests is defined here: [testvalue.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/testvalue.xsd)
 
-- [testoutput.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/testoutput.xsd)
+![Integration test schema](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/xsd/testvalue.png)
+
+Click [here](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/xsd/testvalue.png) for original image.
+
+The schema used to determine whether a value has appeared correctly in the generated SLD file using XPATH and the schema is defined here:
+[testoutput.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/testoutput.xsd)
+
+![XPATH schema](https://github.com/robward-scisys/sldeditor/blob/master/doc/img/devguide/xsd/testoutput.png)
 
 ## SLD Editor project files
 These XML files are not based on JAXB.
