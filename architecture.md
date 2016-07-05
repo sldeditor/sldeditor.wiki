@@ -4,7 +4,7 @@ The following pages describe how different aspects of the application are implem
 - [SLDData](slddata)
 - [Display Panels](displaypanels)
 - [Edit Window](editwindows)
-- [XML](xml)
+- [XML Schemas](xml)
 - [Edit Panels](editpanels)
 - [Fields](fields)
 - [Field Id](fieldid)
