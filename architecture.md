@@ -1,0 +1,15 @@
+# Architecture
+The following pages describe how different aspects of the application are implemented:
+- [Application Framework](appframework)
+- [SLDData](slddata)
+- [Display Panels](displaypanels)
+- [Edit Window](editwindows)
+- [XML](xml)
+- [Edit Panels](editpanels)
+- [Fields](fields)
+- [Field Id](fieldid)
+- [Vendor Option](vendoroption)
+- [SelectedSymbol](selectedsymbol)
+- [Expressions/Filters/Functions](functions)
+- [File Handling](filehandling)
+- [Localisation](localisation)
