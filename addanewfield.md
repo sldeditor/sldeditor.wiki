@@ -3,7 +3,7 @@
 The following guide shows how a field can be added to a panel to allow the value to be edited.
 
 ## Update `FieldIdEnum`
-The [`FieldIfEnum`](fieldid) uniquely identifies a field on a panel, if the `FieldIdEnum` does not exist then, it needs to be added to `src/main/resources/xsd/fieldid.xsd`.
+The [`FieldIdEnum`](fieldid) uniquely identifies a field on a panel, if the `FieldIdEnum` does not exist then, it needs to be added to `src/main/resources/xsd/fieldid.xsd`.
 
 After adding it clean the build to force maven to regenerate the `FieldIdEnum.java` file:
 
