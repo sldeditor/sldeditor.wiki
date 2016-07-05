@@ -1,4 +1,4 @@
-# XML
+# XML Schemas
 JAXB has been used to generate Java classes from an xsd schema to read and write data to and from XML files.
 
 On reading the XML file it is validated against it's schema and any messages displayed in the console window.
