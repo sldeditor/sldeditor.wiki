@@ -17,9 +17,9 @@ The release process involves a couple changes to the repository: updating the ve
 ## Create a CHANGELOG.md
 Create a CHANGELOG.md for all merges to master since the previous release. You'll want to create a log for all changes since the previous release and name the resulting file like the target release.
 
-The project uses (Github-Changelog-Generator)[https://github.com/skywinder/Github-Changelog-Generator] to automatically generate a CHANGELOG.md file.
+The project uses [Github-Changelog-Generator](https://github.com/skywinder/Github-Changelog-Generator) to automatically generate a CHANGELOG.md file.
 
-Follow the instructions to install (Github-Changelog-Generator)[https://github.com/skywinder/Github-Changelog-Generator] (and Ruby if necessary) and generate a GitHub token.
+Follow the instructions to install [Github-Changelog-Generator](https://github.com/skywinder/Github-Changelog-Generator) (and Ruby if necessary) and generate a GitHub token.
 
 Run the script in `build/changelog` to generate the `CHANGELOG.md` file.
 
