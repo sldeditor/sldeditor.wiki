@@ -28,12 +28,10 @@ Specifies an enumeration uniquely identifying different parts of an SLD symbol.
 ## Environment Variables
 - [envvar.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/envvar.xsd)
 
-## Filter
-filter.xsd
-
 ## Testing
-testvalue.xsd
-testoutput.xsd
+- [testvalue.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/testvalue.xsd)
+
+- [testoutput.xsd](https://github.com/robward-scisys/sldeditor/blob/master/modules/application/src/main/resources/xsd/testoutput.xsd)
 
 ## SLD Editor project files
 These XML files are not based on JAXB.
