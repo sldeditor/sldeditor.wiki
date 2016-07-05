@@ -5,6 +5,9 @@ On reading the XML file it is validated against it's schema and any messages dis
 
 The xsd files are in the folder `src/main/resources/xsd`.
 
+### Text Labels
+All text labels use the localisation keys, explained [here](localisation).
+
 ## Attribute Panel Configuration
 The panels displayed in the application to allow the configuration of values are made up of the following configuration definitions.
 
