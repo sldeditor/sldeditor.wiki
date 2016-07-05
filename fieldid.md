@@ -5,7 +5,7 @@ A field is uniquely identified by::
 - Name of details panel class
 - Field identifier - FieldIdEnum
 
-FieldIdEnum is defined in `se-common/src/main/resources/xsd/fieldid.xsd` which in turn using the JAXB xjc generator creates FieldIdEnum.java.
+FieldIdEnum is defined in `src/main/resources/xsd/fieldid.xsd` which in turn using the JAXB xjc generator creates FieldIdEnum.java.
 
 As detail panels are read from configuration the GraphicPanelFieldManager class is populated with details of:
 - Panel class names
