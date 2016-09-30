@@ -67,7 +67,7 @@ Tag the release.  In a working copy of the sldeditor repo:
     git tag -a v0.2.0 -m '0.2.0'
 
     # push the tag
-    git push --tags sldeditor
+    git push --tags
 
 ### GitHub issues
 
