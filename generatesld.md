@@ -34,7 +34,7 @@ The import will read the MXD file and write the contents to the output folder in
 
 ## NOTE
 The folder containing the required dll must be on the system PATH and the 32bit Java in the ArcGIS Desktop installation must be used.<p>
-Hence the `genearetSLD.bat` batch file looks like this:<p>
+Hence the `generateSLD.bat` batch file looks like this:<p>
 `"%AGSDESKTOPJAVA%"\java\jre\bin\java -Xss2m -Xmx512m -Djava.library.path="%AGSDESKTOPJAVA%\bin" -classpath "%AGSDESKTOPJAVA%\java\lib\arcobjects.jar";ImportMXD.jar com.sldeditor.importdata.esri.ImportMXD %1 %INTERMEDIATE_FILE%`
 <p>
 When running Eclipse this approach does not work because it can not expand the environment variables passed to the virtual machine.
