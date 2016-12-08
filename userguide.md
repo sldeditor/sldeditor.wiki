@@ -310,6 +310,14 @@ The currently supported raster file formats:
 If a user configures a data source for a symbol and then loads another SLD symbol the data source information is lost.  The sticky data source tool is a toggle switch.  Clicking on the sticky data source tool remembers the data source information, so loading a new SLD symbol does not lose the data source information.  Whilst looking at he Map Render tab for example it is possible to quickly view different SLD symbols with the same data source.
 
 ### YSLD
+Allows YSLD files to be imported into the SLD Editor and SLD symbols exported as YSLD files.
+
+The tool is available if the following tree items are selected in the file system window:
+
+| File                       | Description           |
+|----------------------------|-----------------------|
+| file.sld                   | Export to YSLD file   |
+| file.ysld                  | Import YSLD file      |
 
 ## Undo
 The SLD Editor application supports undo and redo functionality throughout.
