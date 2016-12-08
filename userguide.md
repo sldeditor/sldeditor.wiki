@@ -4,7 +4,23 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
 
 [1]: http://www.opengeospatial.org/standards/sld        "Styled Layer Descriptors"
 
-[Vendor Option](#vendor-option)
+## Contents
+
+[File System](#file-system)
+[SLD File](#sld-file)
+[SLD Editor File](#sld-editor-file)
+[Data Sources](#data-sources)
+[GeoServer](#geoserver)
+[SLD Tree Structure](#sld-tree-structure)
+[Vendor Options](#vendor-options)
+[Legend](#legend)
+[Tools](#tools)
+[Save Legend](#save-legend)
+[Save Legend HTML](#save-legend-html)
+[Scale](#scale)
+[Vector](#vector)
+[Raster](#raster)
+[Undo/Redo](#undo)
 
 ## File System
 
@@ -39,6 +55,8 @@ SLD Editor workspace files contain the following information:
 * SLD options, e.g. vendor options supported
 
 SLD Editor workspace files allow SLD files to be worked on without the constraint of be being attached to the data source.
+
+## SLD Editor File
 
 ### Opening SLD Editor Workspace File
 SLD Editor workspace files are opened by:
@@ -140,7 +158,7 @@ The following vendor options are supported:
  - ext:// shapes
  - windbarb:// Weather wind barbs
 
-### Legend
+## Legend
 The legend entry graphic is displayed in the editing window and redrawn when SLD attributes are updated.
 
 The following options are available by clicking the right mouse button on the legend graphic:
