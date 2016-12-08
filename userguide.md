@@ -1,8 +1,6 @@
 # SLD Editor
 
-The SLD Editor is a graphical editor written in Java that allows a user to create, and edit [Styled Layer Descriptors][1]
-
-[1]: http://www.opengeospatial.org/standards/sld        "Styled Layer Descriptors"
+The SLD Editor is a graphical editor written in Java that allows a user to create, and edit [OGC Styled Layer Descriptors](http://www.opengeospatial.org/standards/sld) interactively using a graphical user interface.
 
 ## Contents
 
@@ -21,6 +19,7 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
   + [Vector](#vector)
   + [Raster](#raster)
 * [Undo/Redo](#undo)
+* [Preferences](#preferences)
 
 ## File System
 
@@ -30,7 +29,6 @@ The file system is displayed in a window, it displays all folders in the file sy
 |----------------|-----------------------------------|
 | file.sld       | Styled Layer Description File     |
 | file.sldeditor | SLD Editor Workspace file         |
-| file.json      | Esri MXD Import intermediate file |
 
 By clicking on a file in the file system window it is loaded and displayed in the editing window.
 
@@ -38,15 +36,17 @@ By clicking on a file in the file system window it is loaded and displayed in th
 An SLD file can be viewed or edited by:
 
 - Clicking on an SLD file in the file system window.
-- Using the SLD->Open menu option.
+- Using the _SLD->Open_ menu option.
 
-The symbol can be viewed and edited, any changes can be saved by choosing the SLD->Save or SLD->Save As menu options.
+The symbol can be viewed and edited, any changes can be saved by choosing the _SLD->Save_ or _SLD->Save As_ menu options.
 
 ### Data Source Attributes
-When an SLD file is loaded the application tries to extract all data source attributes referenced in the SLD.
+When a SLD file is loaded the application tries to extract all data source attributes referenced in the SLD.
 When specifying a data source field as the source of an SLD data attribute then attributes of the correct type are presented to the user.
 Further attributes can be added by extending the data source attributes.
-When saving an SLD file only the SLD data is saved, any knowledge of other fields available in the data source are lost unless the SLD is saved as part of an SLD Editor workspace.
+When saving an SLD file only the SLD data is saved, any knowledge of other fields available in the data source are lost unless the SLD is saved as part of an SLD Editor workspace file.
+
+## SLD Editor File
 
 SLD Editor workspace files contain the following information:
 
@@ -56,18 +56,16 @@ SLD Editor workspace files contain the following information:
 
 SLD Editor workspace files allow SLD files to be worked on without the constraint of be being attached to the data source.
 
-## SLD Editor File
-
 ### Opening SLD Editor Workspace File
 SLD Editor workspace files are opened by:
 
 - Selecting a .sldeditor file in the file system window.
-- File->Open menu option
+- _File->Open_ menu option
 
 ### Saving SLD Editor Workspace File
 SLD Editor workspace files are saved by selecting either menu option:
-- File->Save
-- File->Save As
+- _File->Save_
+- _File->Save As_
 
 ## Data Sources
 Data sources contain the data that the SLD renders, typically this is a database, shape file etc.
@@ -93,8 +91,7 @@ Connections to GeoServer instances appear at the top of the file system window, 
 To add a new connection, click on the **GeoServer** tree node and then click on the *New* button.
 A dialog is displayed allowing GeoServer connection properties to be configured, on press the *OK* button the
 GeoServer connection is displayed under the **GeoServer** tree node and is written to the application property file.
-When the SLD Editor is started in the future the GeoServer connection will be read from the application property file and displayed
-in the filesystem window.
+When the SLD Editor is started in the future the GeoServer connection will be read from the application property file and displayed in the filesystem window.
 
 Passwords are stored in the application property file as encrypted strings.
 
@@ -114,7 +111,7 @@ The structure of the SLD symbol is displayed in the tree view, clicking on indiv
 - Display the selected part of the symbol in a form allowing attribute data to be viewed and edited.
 - Render the selected part of the symbol.
 
-Where a SLD symbol contains multiple rules they are all displayed at once. 
+Initially the whole symbol is displayed including all rules and symbolizers. Clicking on a specific rule or symbolizer will display the selected part of the symbol.
 
 Where items are optional, e.g. fills and strokes, they can be enabled/disabled using the associated checkbox. 
 
@@ -124,7 +121,7 @@ By selecting an item within the tree structure for SLD to feature type style and
 
 E.g. click on a feature type style will create an additional rule.
 
-When clicking on a rule the specific point, line, polygon or text button must be clicked on to create the correct symbolizer.
+When clicking on a rule the specific point, line, polygon, raster or text button must be clicked on to create the correct symbolizer.
 
 ### SLD Attribute Editing
 
@@ -279,9 +276,4 @@ The currently supported raster file formats:
 ## Undo
 The SLD Editor application supports undo and redo functionality throughout.
 
-## Importing Symbology
-Symbology from other formats can be imported into the SLD Editor application as follows:
-- Esri MXD - Esri MXD symbology can be imported into the application using a standalone application which generates an intermediate json file.
-The file appears in the file system window as a folder which when expanded shows all the layers within the MXD file.
-Clicking on a layer displays it in the editor window which allows it to be edited.
-The contents of the intermediate file are read-only, and need to be saved to separate SLD files to retain any changes. 
+## Preferences
