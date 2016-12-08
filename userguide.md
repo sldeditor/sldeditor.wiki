@@ -4,6 +4,8 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
 
 [1]: http://www.opengeospatial.org/standards/sld        "Styled Layer Descriptors"
 
+[Vendor Option](#vendor-option)
+
 ## File System
 
 The file system is displayed in a window, it displays all folders in the file system and any known SLD Editor file types:
