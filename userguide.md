@@ -18,6 +18,7 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
   + [Scale](#scale)
   + [Vector](#vector)
   + [Raster](#raster)
+  + [Sticky Data Sources](#sticky-data-sources)
 * [Undo/Redo](#undo)
 * [Preferences](#preferences)
 
@@ -185,7 +186,7 @@ On loading a SLD file the minimum vendor option version is calculated.  The vend
 On loading a SLD workspace file the vendor option version is set from the value stored in the file.
 
 ## Legend
-The legend entry graphic is displayed in the editing window and redrawn when SLD attributes are updated.
+The legend entry graphic is displayed in the Legend tab and redrawn when SLD attributes are updated.
 
 The following options are available by clicking the right mouse button on the legend graphic:
 
@@ -198,6 +199,7 @@ Further legend options are available as tools.
 
 ## Tools
 The SLD Editor application tools are accessed by clicking on items in the file system window.
+
 ### Save Legend
 Saves the legend images for a single style or group of styles to an output folder.
 
@@ -301,6 +303,10 @@ There are two tools available when a user clicks on a supported raster format:
 The currently supported raster file formats:
 
 - Image files (tiff/tif, jpg, gif)
+
+### Sticky Data Sources
+
+If a user configures a data source for a symbol and then loads another SLD symbol the data source information is lost.  The sticky data source tool is a toggle switch.  Clicking on the sticky data source tool remembers the data source information, so loading a new SLD symbol does not lose the data source information.  Whilst looking at he Map Render tab for example it is possible to quickly view different SLD symbols with the same data source.
 
 ## Undo
 The SLD Editor application supports undo and redo functionality throughout.
