@@ -6,7 +6,7 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
 
 * [File System](#file-system)
 * [SLD File](#sld-file)
-* [SLD Editor File](#sld-editor-file)
+* [SLD Editor Workspace File](#sld-editor-workspace-file)
 * [Data Sources](#data-sources)
 * [GeoServer](#geoserver)
 * [SLD Tree Structure](#sld-tree-structure)
@@ -46,7 +46,7 @@ When specifying a data source field as the source of an SLD data attribute then 
 Further attributes can be added by extending the data source attributes.
 When saving an SLD file only the SLD data is saved, any knowledge of other fields available in the data source are lost unless the SLD is saved as part of an SLD Editor workspace file.
 
-## SLD Editor File
+## SLD Editor Workspace File
 
 SLD Editor workspace files contain the following information:
 
@@ -144,7 +144,6 @@ The functions are restricted according to the function return type matching the 
 
 ## Vendor Options
 The SLD standard can be extended through the use of vendor options.
-The vendor option supported for the symbol can be changed by selecting the Tools->Options menu option.
 The following vendor options are supported:
 - No Vendor options, strict SLD standard with no vendor options.
 - GeoServer Vendor Options, the following GeoServer vendor options are supported:
@@ -152,8 +151,38 @@ The following vendor options are supported:
  - Labelling
  - Random fill
  - WKT
- - ext:// shapes
+ - ext:// shapes, including arrows
  - windbarb:// Weather wind barbs
+ - qgis:// QGIS markers
+ - Raster contrast enhancement
+
+### Vendor Option Version
+By setting the the vendor option version the user can target a specific version of GeoServer and know that the SLD will not contain vendor options that are unsupported.
+
+The vendor option version for a symbol is set on the Vendor Option tab.
+
+Selecting a vendor option version restricts which vendor option fields are displayed.  For example setting a vendor option version of 2.4.2 only the vendor option fields up to and including those supported by GeoServer 2.4.2 are displayed.
+
+### Downgrading
+If a vendor option version is downgraded any values in the vendor option fields that are not supported by the new version **WILL BE LOST**.
+
+### Setting the Vendor Option Version
+The vendor option version of a symbol is set by a combination of values when a symbol is loaded.
+
+#### Target Vendor Option Version
+The target vendor option is set by selecting the _Tools->Options_ menu option.
+Any new SLD symbols created within the SLD Editor will assume this vendor option version.
+
+#### SLD file
+On loading a SLD file the minimum vendor option version is calculated.  The vendor option version is set to the higher of the SLD symbol and the target vendor option version. 
+
+| SLD Minimum version | Target Vendor Option Version | Resulting vendor option version |
+|---------------------|------------------------------|---------------------------------|
+| 2.4.2               | 2.8.0                        | 2.8.0 |
+| 2.10.0              | 2.8.0                        | 2.10.0 |
+
+#### SLD Editor workspace file
+On loading a SLD workspace file the vendor option version is set from the value stored in the file.
 
 ## Legend
 The legend entry graphic is displayed in the editing window and redrawn when SLD attributes are updated.
