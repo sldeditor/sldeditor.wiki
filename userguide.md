@@ -6,21 +6,21 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
 
 ## Contents
 
-[File System](#file-system)
-[SLD File](#sld-file)
-[SLD Editor File](#sld-editor-file)
-[Data Sources](#data-sources)
-[GeoServer](#geoserver)
-[SLD Tree Structure](#sld-tree-structure)
-[Vendor Options](#vendor-options)
-[Legend](#legend)
-[Tools](#tools)
-[Save Legend](#save-legend)
-[Save Legend HTML](#save-legend-html)
-[Scale](#scale)
-[Vector](#vector)
-[Raster](#raster)
-[Undo/Redo](#undo)
+* [File System](#file-system)
+* [SLD File](#sld-file)
+* [SLD Editor File](#sld-editor-file)
+* [Data Sources](#data-sources)
+* [GeoServer](#geoserver)
+* [SLD Tree Structure](#sld-tree-structure)
+* [Vendor Options](#vendor-options)
+* [Legend](#legend)
+* [Tools](#tools)
+  + [Save Legend](#save-legend)
+  + [Save Legend HTML](#save-legend-html)
+  + [Scale](#scale)
+  + [Vector](#vector)
+  + [Raster](#raster)
+* [Undo/Redo](#undo)
 
 ## File System
 
@@ -243,6 +243,7 @@ To change a scale double click in the table cell and enter a new scale.  The bac
 Allows the style of a GeoServer layer to be updated from the SLD Editor application.
 
 The tool is available if the following tree items are selected in the file system window:
+
 | File            | Description                                          |
 |-----------------|------------------------------------------------------|
 | GeoServer Layer | Allows the style to be updated for a GeoServer layer |
@@ -250,22 +251,6 @@ The tool is available if the following tree items are selected in the file syste
 Clicking on the *Layer* button presents a dialog of all the styles present on the GeoServer instance and allows the user to select a new style.
 
 Clicking *Ok* updates the layer style.
-
-### Save Separate SLD Files
-Saves the layers within a collection to separate SLD files in a destination folder.
-
-This tool is only available if the Import Esri MXD extension is built, this will require a valid Esri ArcGIS license to generate the intermediate file from an Esri MXD file.
-
-The tool is available if the following tree items are selected in the file system window:
-
-| File                               | Description                                                                                   |
-|------------------------------------|-----------------------------------------------------------------------------------------------|
-| Esri MXD Layer - Intermediate file | Saves the selected MXD layer to a SLD file in the supplied output folder.                     |
-| Esri MXD File - Intermediate file  | Saves all the MXD layers in the MXD file to separate SLD files in the supplied output folder. |
-
-Clicking on the *SLD* button presents a file dialog to allow the user to select a destination folder into which the SLD files will be written.
-
-The filename of the SLD file is the layer name with the file extension *'.sld*
 
 ### Vector
 There are two tools available when a user clicks on a supported vector format:
