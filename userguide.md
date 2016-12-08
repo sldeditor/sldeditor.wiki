@@ -19,6 +19,7 @@ The SLD Editor is a graphical editor written in Java that allows a user to creat
   + [Vector](#vector)
   + [Raster](#raster)
   + [Sticky Data Sources](#sticky-data-sources)
+  + [YSLD](#ysld)
 * [Undo/Redo](#undo)
 * [Preferences](#preferences)
 
@@ -308,7 +309,26 @@ The currently supported raster file formats:
 
 If a user configures a data source for a symbol and then loads another SLD symbol the data source information is lost.  The sticky data source tool is a toggle switch.  Clicking on the sticky data source tool remembers the data source information, so loading a new SLD symbol does not lose the data source information.  Whilst looking at he Map Render tab for example it is possible to quickly view different SLD symbols with the same data source.
 
+### YSLD
+
 ## Undo
 The SLD Editor application supports undo and redo functionality throughout.
 
 ## Preferences
+The preference panel can be display by selecting _Tools->Options_.
+The following options are persisted.
+
+### Use Anti Alias
+Renders the SLD symbol with the anti-alias flag enabled/disabled.
+
+### Save Last Folder Viewed
+If the option is enabled the last folder viewed in the file window is remembered.  When restarting the application the last view folder will be displayed in the file window.  If a folder is specified on the application command line it overrides the last folder viewed.
+
+### Check App Version on Start Up
+If the option is enabled on startup the application checks to see if there is a later version of the SLD Editor available.
+
+### UI Layout
+Swaps between non-docked and dockable windows in the application, requires an application restart.
+
+### Default Target Vendor Option Version
+Sets the target vendor option version, see [Vendor Options](#vendor-options)
