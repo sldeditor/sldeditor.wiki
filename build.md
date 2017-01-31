@@ -31,3 +31,8 @@ The build status of the master branch is shown on the README.md file.
 As part of the maven build Jacoco is used to generate code coverage statistics and at the end of the build they are uploaded to [Coveralls.io](https://coveralls.io/github/robward-scisys/sldeditor).
 
 The code coverage statistics of the master branch is shown on the README.md file.
+
+# Maven Dependencies
+To determine whether the project dependencies are upto date, run the following:
+
+`mvn versions:display-dependency-updates`
