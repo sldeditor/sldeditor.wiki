@@ -1,5 +1,3 @@
-This guide is based on the OpenLayers project's contribution guide.
-
 # Asking Questions
 
 When you want to get involved and discuss new features or changes, please use the [mailing list](https://groups.google.com/forum/#!forum/sld-editor-dev).
@@ -13,10 +11,6 @@ See [SLD Editor Developers Guide](https://github.com/robward-scisys/sldeditor/wi
 Our preferred means of receiving contributions is through pull requests. Make sure that your pull request follows our pull request guidelines below before submitting it.
 
 This page describes what you need to know to contribute code to SLD Editor as a developer.
-
-## Contributor License Agreement
-
-Before accepting a contribution, we ask that you provide us a Contributor License Agreement. If you are making your contribution as part of work for your employer, please follow the guidelines on submitting a Corporate Contributor License Agreement. If you are making your contribution as an individual, you can submit a digital Individual Contributor License Agreement.
 
 ## Pull request guidelines
 
