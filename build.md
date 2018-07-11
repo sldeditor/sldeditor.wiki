@@ -1,7 +1,7 @@
 # Build SLD Editor Locally
 To build the SLD Editor application the following tools are needed:
 
-* Apache Maven 3.3.3 or later
+* Apache Maven 3.5.0 or later
 * Java 8 JDK
 
 https://github.com/robward-scisys/sldeditor.git
